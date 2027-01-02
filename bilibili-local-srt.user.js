@@ -921,8 +921,6 @@
         const visible = actualVisibility === null
             ? fallbackVisible
             : actualVisibility && fallbackVisible;
-            ? fallbackVisible
-            : actualVisibility;
 
         uploadButton.classList.toggle(
             'controls-hidden',
